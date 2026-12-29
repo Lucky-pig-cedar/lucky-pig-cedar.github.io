@@ -1,0 +1,6 @@
+{
+  "apiBase": "https://lucky-pig-api.lucky-pig-cedar.workers.dev",
+  "enabledPersonas": [
+    "self"
+  ]
+}
